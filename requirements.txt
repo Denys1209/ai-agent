@@ -1,0 +1,6 @@
+llama-cpp-python
+grpcio
+grpcio-tools
+protobuf
+chromadb
+numpy<2
